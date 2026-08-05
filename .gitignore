@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.aios_workspace/
+.pytest_cache/
+
+plan.txt
